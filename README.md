@@ -26,6 +26,8 @@
 <!-- AUTO-REPOS:START -->
 | Repository | Language | Updated | Description |
 | --- | --- | --- | --- |
+| [**foxy-file**](https://github.com/FOXLIGO/foxy-file) | Rust | 2026-12-21 | Foxy File - 100% offline, debloated Windows & Android file manager with local WiFi LAN sharing |
+| [**rusty-file**](https://github.com/FOXLIGO/rusty-file) | Rust | 2026-12-21 | Custom offline-first & LAN-safe file manager based on rustyfiles |
 | [**kenzo-os-arrowos-8.1**](https://github.com/FOXLIGO/kenzo-os-arrowos-8.1) | Python | 2026-12-20 | Kenzo OS — Lightweight, Wi-Fi-Only, Thermally Tuned Custom ROM for Xiaomi Redmi Note 3 (kenzo), fully based on ArrowOS 8.1 (Android 8.1.0 Oreo) |
 | [**android_kernel_xiaomi_msm8956**](https://github.com/FOXLIGO/android_kernel_xiaomi_msm8956) | C | 2026-12-20 | Kenzo-OS Kernel (Linux 3.10.108) for Xiaomi Redmi Note 3 (kenzo/kate, Android 8.1) — Clean v1.1, SukiSU-Nova + Linux v4.0 OverlayFS v2.0, and FQ_CODEL + native 8.1 SELinux v2.1 |
 | [**ScreenRecorder-**](https://github.com/FOXLIGO/ScreenRecorder-) | Kotlin | 2026-12-18 | Lightweight Android screen recorder (Kotlin, API 24+) with floating widget, 480p-1080p / 15-60 FPS presets, and internal + mic audio |
