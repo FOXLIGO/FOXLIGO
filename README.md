@@ -33,11 +33,11 @@
 <!-- AUTO-REPOS:START -->
 | Repository | Language | Updated | Description |
 | --- | --- | --- | --- |
-| [**AL-AX3-751S_V1.5-A33-CustomOS**](https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS) | Python | 2026-12-24 | Ultra-lean offline Android 5.1.1 Custom OS ROM, firmware repack tools, patches, and live-verified Linux 3.4.39 kernel for Allwinner A33 tablet (AL-AX3-751S_V1.5) |
-| [**AL-AX3-751S_V1.5-kernel-3.4.39**](https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39) | Shell | 2026-12-24 | A-to-Z reproducible Linux 3.4.39 custom kernel build guide, configs, patches, and verification reports for Allwinner A33 tablet (AL-AX3-751S_V1.5, Android 5.1.1) |
+| [**AL-AX3-751S_V1.5-A33-CustomOS**](https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS) | Python | 2026-12-25 | Ultra-lean offline Android 5.1.1 Custom OS ROM, firmware repack tools, patches, and live-verified Linux 3.4.39 kernel for Allwinner A33 tablet (AL-AX3-751S_V1.5) |
+| [**AL-AX3-751S_V1.5-kernel-3.4.39**](https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39) | Shell | 2026-12-25 | A-to-Z reproducible Linux 3.4.39 custom kernel build guide, configs, patches, and verification reports for Allwinner A33 tablet (AL-AX3-751S_V1.5, Android 5.1.1) |
+| [**A33-Thermal-Control**](https://github.com/FOXLIGO/A33-Thermal-Control) | Java | 2026-12-25 | Ultra-lightweight native Android 5.1.1 thermal/CPU/GPU/RAM controller for Allwinner A33 |
 | [**FOXY-OS-Launcher**](https://github.com/FOXLIGO/FOXY-OS-Launcher) | Java | 2026-12-24 | Ultra-lightweight native Android 5.1.1 Home Launcher for Allwinner A33 / FOXY OS |
 | [**FOXY-OS-Extras**](https://github.com/FOXLIGO/FOXY-OS-Extras) | Java | 2026-12-24 | SystemUI navbar RRO overlay and offline Play Billing stub for FOXY OS (Allwinner A33) |
-| [**A33-Thermal-Control**](https://github.com/FOXLIGO/A33-Thermal-Control) | Java | 2026-12-24 | Ultra-lightweight native Android 5.1.1 thermal/CPU/GPU/RAM controller for Allwinner A33 |
 | [**kenzo-os-arrowos-8.1**](https://github.com/FOXLIGO/kenzo-os-arrowos-8.1) | Python | 2026-12-22 | Kenzo OS — Lightweight, Wi-Fi-Only, Thermally Tuned Custom ROM for Xiaomi Redmi Note 3 (kenzo), fully based on ArrowOS 8.1 (Android 8.1.0 Oreo) |
 | [**foxy-file**](https://github.com/FOXLIGO/foxy-file) | Rust | 2026-12-21 | Foxy File - 100% offline, debloated Windows & Android file manager with local WiFi LAN sharing |
 | [**rusty-file**](https://github.com/FOXLIGO/rusty-file) | Rust | 2026-12-21 | Custom offline-first & LAN-safe file manager based on rustyfiles |
