@@ -12,6 +12,7 @@ Independent Android, systems, and web developer building lightweight, offline-fi
 <!-- AUTO-REPOS:START -->
 | Repository | Language | Updated | Description |
 | --- | --- | --- | --- |
+| [**FoxyLinux-PC-Helper**](https://github.com/FOXLIGO/FoxyLinux-PC-Helper) | Python | 2026-12-28 | — |
 | [**FoxyLinux-OS**](https://github.com/FOXLIGO/FoxyLinux-OS) | C | 2026-12-27 | Ultra-lightweight zero-Android custom Linux framebuffer desk-monitor OS for Allwinner A33 (1024x600) |
 | [**AL-AX3-751S_V1.5-A33-CustomOS**](https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS) | Python | 2026-12-27 | Ultra-lean offline Android 5.1.1 Custom OS ROM, firmware repack tools, patches, and live-verified Linux 3.4.39 kernel for Allwinner A33 tablet (AL-AX3-751S_V1.5) |
 | [**AL-AX3-751S_V1.5-kernel-3.4.39**](https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39) | Shell | 2026-12-27 | A-to-Z reproducible Linux 3.4.39 custom kernel build guide, configs, patches, and verification reports for Allwinner A33 tablet (AL-AX3-751S_V1.5, Android 5.1.1) |
